@@ -1,0 +1,10 @@
+{
+  "format_version": 1,
+  "id": "app.foxanthrope.plane_spotter",
+  "name": "Plane Spotter",
+  "version": "0.1.0",
+  "api_version": "27.12.0",
+  "description": "The planes flying over you, live: each one crosses the front as it passes, a radar on the back.",
+  "author": "Foxanthrope",
+  "heap_size_kib": 192
+}
